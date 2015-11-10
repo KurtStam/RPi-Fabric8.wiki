@@ -17,9 +17,9 @@ Instructions specific to MacOS.
 2. Figure out the IP address it gets assigned, either by hooking up a keyboard and monitor, or by using _nmap_.
 3. Login as root/hypriot
 4. Run
-....
-apt-get update
-apt-get upgrade
-apt-get install gccgo
-....
+
+    apt-get update
+    apt-get upgrade
+    apt-get install gccgo
+
 5. lkjlkj
