@@ -17,9 +17,15 @@ Instructions specific to MacOS.
 2. Figure out the IP address it gets assigned, either by hooking up a keyboard and monitor, or by using _nmap_.
 3. Login as root/hypriot
 4. Run
-
     apt-get update
     apt-get upgrade
-    apt-get install gccgo
+    apt-get install gcc
+    apt-get install make
 
-5. lkjlkj
+5. Install Go
+    git clone https://go.googlesource.com/go
+    cd go
+    git fetch --all
+    git checkout go1.4.3
+    cd src
+    ./all.bash
